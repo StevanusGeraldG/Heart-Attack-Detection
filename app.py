@@ -38,11 +38,12 @@ def make_prediction(features):
     input_array = np.array(features).reshape(1, -1)
     X_scaled = scaler.transform(input_array)
     prediction = model.predict(X_scaled)
-    prediction = "Heart Attack Detected" if prediction[0] == 1 else "No Heart Attack Detected"
+    prediction = "Sakit nih Pasien" if prediction[0] == 1 else "Aman aja Boyyy (Kayanya)"
 
     return prediction
 
 if __name__ == '__main__':
     main()
+
 
 
